@@ -10,5 +10,11 @@
     "password": "user123",
     "role": "user",
     "name": "user"
+  },
+  {
+    "username": "User",
+    "password": "User123",
+    "role": "user",
+    "name": "Dika"
   }
 ]

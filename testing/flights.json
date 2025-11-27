@@ -51,14 +51,14 @@
     "kuota": {
       "Economy": 20,
       "Business": 10,
-      "First": 5
+      "First": 4
     }
   },
   {
     "id": "FL1234",
     "maskapai": "BatikAir",
-    "asal": "Samarinda",
-    "tujuan": "Bali",
+    "asal": "samarinda",
+    "tujuan": "bali",
     "tanggal": "2025-12-12",
     "jam": "20:00",
     "kelas_tersedia": [

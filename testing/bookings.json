@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "booking_code": "BK77440",
+    "username": "user",
+    "flight_id": "FL1234",
+    "maskapai": "BatikAir",
+    "kelas": "First",
+    "price": 1600000,
+    "status": "Approved",
+    "created_at": "2025-11-27 20:55:55",
+    "approved_at": "2025-11-27 20:56:33",
+    "approved_by": "admin",
+    "seat": "13A"
+  }
+]

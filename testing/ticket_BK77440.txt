@@ -1,0 +1,12 @@
+=== STRUK / TIKET PEMESANAN PESAWAT ===
+Booking Code : BK77440
+User         : user
+Maskapai     : BatikAir
+Flight ID    : FL1234
+Kelas        : First
+Harga        : Rp1,600,000
+Status       : Approved
+Seat         : 13A
+Approved At  : 2025-11-27 20:56:33
+----------------------------------------
+Terima kasih telah memesan tiket bersama kami.
